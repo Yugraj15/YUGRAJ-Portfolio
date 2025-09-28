@@ -1,0 +1,5 @@
+- [x] Remove cursor div from index.html
+- [x] Remove cursor: none from body in styles.css
+- [x] Remove .cursor and .cursor-hover styles from styles.css
+- [x] Remove cursor logic from script.js
+- [x] Test the website without custom cursor

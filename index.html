@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yugraj Kaushik - Aspiring Developer | Data Analyst | Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>YK</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing Section -->
+    <section id="home" class="landing">
+        <div class="landing-container">
+            <div class="landing-left">
+                <div class="text-content">
+                    <h1 class="name-title">Yugraj Kaushik</h1>
+                    <p class="tagline">Full-Stack Developer | Data Analyst | Designer</p>
+                    <p class="intro">Aspiring developer with strong academic background and practical experience in building impactful solutions through data analysis and modern web technologies.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/Yugraj15" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/yugrajkaushik" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.behance.net/yugrajkaushik" target="_blank" class="social-link">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                        <a href="mailto:yugrajkaushik@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    
+                    <button class="resume-btn" onclick="downloadResume()">
+                        <i class="fas fa-download"></i>
+                        Download Resume
+                    </button>
+                </div>
+            </div>
+            
+            <div class="landing-right">
+                <div class="profile-container">
+                    <div class="profile-image">
+                        <img src="yugpic.jpg" alt="Yugraj Kaushik" />
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll Down</div>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Aspiring developer and data analyst with a strong academic background (GPA: 8.88) and practical experience in web development, data analysis, and AI-driven applications. Skilled in data visualization using Power BI and Excel and proficient in front-end technologies like JavaScript, HTML, and CSS.</p>
+                    <p>Eager to leverage skills in data analysis and collaboration to build impactful solutions that make a difference in the digital world.</p>
+                    
+                    <div class="fun-fact">
+                        <h4>Fun Fact</h4>
+                        <p>I’m an esports athlete who enjoys high-pressure moments… which might explain why I’m equally obsessed with making coffee. </p>
+                    </div>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Languages</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Frameworks & Libraries</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Databases</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Firebase</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Tools & Platforms</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag">Power BI</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Vercel</span>
+                            <span class="skill-tag">Godot</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <!-- Web Development -->
+            <div class="project-category">
+                <h3 class="category-title">Web Development</h3>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="flowstatebg.png" alt="FlowState" />
+                        </div>
+                        <div class="project-content">
+                            <h4>FlowState – Ultimate Productivity Companion</h4>
+                            <p>Full-stack productivity suite with Pomodoro timer, task manager, and Spotify integration for distraction-free workflow management.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Vercel</span>
+                            </div>
+                            <a href="https://flow-state-sooty.vercel.app/" target="_blank" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="algoassistbg.png" alt="AlgoAssist" />
+                        </div>
+                        <div class="project-content">
+                            <h4>AlgoAssist – AI-Powered Code Helper</h4>
+                            <p>MERN-based app with Gemini integration to explain, debug, and analyze code with algorithm detection and pseudocode generation.</p>
+                            <div class="tech-stack">
+                                <span>MERN</span>
+                                <span>Gemini AI</span>
+                                <span>Tailwind</span>
+                                <span>MongoDB</span>
+                            </div>
+                            <a href="https://algoassist.onrender.com/" target="_blank" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Development -->
+            <div class="project-category">
+                <h3 class="category-title">Game Development</h3>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="gamebg.png" alt="Mortal Anatomy" />
+                        </div>
+                        <div class="project-content">
+                            <h4>Mortal Anatomy – Educational Human Systems Game</h4>
+                            <p>Interactive educational game allowing users to explore different human body systems with 3D labeled views and integrated videos.</p>
+                            <div class="tech-stack">
+                                <span>Godot</span>
+                                <span>3D Modeling</span>
+                                <span>Itch.io</span>
+                            </div>
+                            <a href="https://yugraj15.itch.io/mortal-anatomy" target="_blank" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UI/UX Design -->
+            <div class="project-category">
+                <h3 class="category-title">UI/UX Design</h3>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="erpcvrui.png" alt="Bank Dashboard" />
+                        </div>
+                        <div class="project-content">
+                            <h4>Bank ERP Dashboard</h4>
+                            <p>Modern bank ERP system UI prototype with functional interface design, featuring comprehensive financial management tools.</p>
+                            <div class="tech-stack">
+                                <span>Figma</span>
+                                <span>UI Design</span>
+                                <span>Prototyping</span>
+                            </div>
+                            <a href="https://www.figma.com/design/tnaPSniHMkLcG3x06ML6tW/dashboard?node-id=0-1&t=u7ZdhaxH04RoESwR-1" target="_blank" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="hpcvrui.png" alt ="Headphone Landing" />
+                        </div>
+                        <div class="project-content">
+                            <h4>Headphone Landing Page</h4>
+                            <p>Modern and sleek landing page design for premium headphones with engaging visuals and smooth user experience.</p>
+                            <div class="tech-stack">
+                                <span>Figma</span>
+                                <span>Landing Design</span>
+                                <span>UI/UX</span>
+                            </div>
+                            <a href="https://www.figma.com/design/xC7SjXwWoi8i8Y2a3LhPEl/headphones?node-id=0-1&t=2MgG03Sk75OiNB8q-1" target="_blank" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Data Analytics -->
+            <div class="project-category">
+                <h3 class="category-title">Data Analytics</h3>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Data Analytics Project" />
+                        </div>
+                        <div class="project-content">
+                            <h4>Data Analytics Dashboard</h4>
+                            <p>Comprehensive data analytics project featuring interactive visualizations, statistical analysis, and business intelligence insights.</p>
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                            </div>
+                            <a href="#" class="project-link">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-content">
+                <div class="resume-viewer">
+                    <iframe src="resume.pdf" width="100%" height="600px" frameborder="0">
+                        Your browser does not support PDFs. <a href="resume.pdf">Download the PDF</a>.
+                    </iframe>
+                </div>
+                <button class="resume-download-btn" onclick="downloadResume()">
+                    <i class="fas fa-download"></i>
+                    Download Resume
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9108283765</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>yugrajkaushik@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-links">
+                    <h3>Connect With Me</h3>
+                    <div class="social-grid">
+                        <a href="https://github.com/Yugraj15" target="_blank" class="contact-social">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com/in/yugrajkaushik" target="_blank" class="contact-social">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://www.behance.net/yugrajkaushik" target="_blank" class="contact-social">
+                            <i class="fab fa-behance"></i>
+                            <span>Behance</span>
+                        </a>
+                        <a href="https://mail.google.com/" class="contact-social">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Yugraj Kaushik. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
