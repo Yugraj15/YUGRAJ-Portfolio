@@ -510,6 +510,12 @@ body {
     font-weight: 500;
 }
 
+.project-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
 .project-link {
     display: inline-block;
     background: var(--gold);
