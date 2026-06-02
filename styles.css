@@ -422,6 +422,7 @@ body {
 
 .projects-grid {
     display: grid;
+    /* Changed back to 1fr so columns can breathe */
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 2rem;
 }
@@ -434,6 +435,11 @@ body {
     transition: var(--transition);
     cursor: pointer;
     position: relative;
+    
+    /* --- NEW CENTERING AND SIZING RULES --- */
+    width: 100%;
+    max-width: 850px; /* This stops single cards from touching the edges */
+    justify-self: center; /* This keeps it dead-center in the available space */
 }
 
 .project-card::before {
@@ -721,6 +727,40 @@ body {
         transform: scale(1);
     }
 }
+
+/* new added */
+
+/* AI Automation Specific Styles */
+.project-tag-container {
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.ai-badge {
+    background-color: var(--dark-emerald);
+    color: var(--soft-ivory);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid var(--text-light);
+    display: inline-block;
+}
+
+/* Smooth scaling behavior for new tool additions */
+.tool-item i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    transition: var(--transition);
+}
+
+.tool-item:hover i {
+    transform: scale(1.1);
+}
+
 
 /* Responsive Design */
 @media (max-width: 768px) {
